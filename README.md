@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Pooja Patel! 👋
 
-<!--
-**poojapatel0987/poojapatel0987** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+- 🎓 Pursuing B.Tech in Computer Science Engineering (AI & ML).
+- 🌱 Learning Java, Python and Data Structures & Algorithms.
+- 🤖 Interested in Artificial Intelligence, Machine Learning and NLP.
+- 🚀 Building practical projects and improving my coding skills.
+
+## 🛠️ Technical Skills
+- Languages: Java, Python, HTML
+- Libraries: NLTK, Pandas, Scikit-learn
+- Areas: NLP, AI/ML, DSA
+
+## 📂 My Projects
+
+### 1. Vocabulary Learning Assistant
+Python-based English vocabulary learning application.
+
+[View Project](https://github.com/poojapatel0987/Vocabulary_Learning_Assistant)
+
+### 2. CampusShield AI
+NLP-based Campus Complaint Management System.
+
+[View Project](https://github.com/poojapatel0987/CampusShield-AI)
+
+## 🎯 Current Goals
+- Improve problem-solving skills.
+- Practice Java DSA.
+- Learn AI and Machine Learning.
+- Build real-world projects.
+
+## 📫 Connect With Me
+- GitHub: [@poojapatel0987](https://github.com/poojapatel0987)
+
+⭐ Thanks for visiting my profile!
